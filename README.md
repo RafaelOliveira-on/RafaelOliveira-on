@@ -13,14 +13,17 @@ Throughout my studies, I have been developing practical skills in Python, SQL, d
 
 <p align="left">
   <a href="https://github.com/RafaelOliveira-on">
-    <img src="https://img.shields.io/badge/GitHub-RafaelOliveira-on-181717?style=for-the-badge&logo=github" alt="GitHub profile" />
+    <img src="https://img.shields.io/badge/GitHub-RafaelOliveira--on-181717?style=for-the-badge&logo=github" alt="RafaelOliveira-on on GitHub" />
   </a>
-  <a href="www.linkedin.com/in/rafael-alves-de-oliveira-aaa9383a0">
-    <img src="https://img.shields.io/badge/LinkedIn-rafael-alves-de-oliveira-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn profile" />
+  <a href="https://www.linkedin.com/in/rafael-alves-de-oliveira-aaa9383a0/">
+    <img src="https://img.shields.io/badge/LinkedIn-Rafael%20Alves%20de%20Oliveira-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Rafael Alves de Oliveira on LinkedIn" />
   </a>
 </p>
 
-> **Replace the highlighted placeholders above** with your real profile links and username.
+<p align="left">
+  <a href="https://github.com/RafaelOliveira-on">GitHub: RafaelOliveira-on</a> ·
+  <a href="https://www.linkedin.com/in/rafael-alves-de-oliveira-aaa9383a0/">LinkedIn: Rafael Alves de Oliveira</a>
+</p>
 
 ---
 
@@ -43,7 +46,7 @@ Throughout my studies, I have been developing practical skills in Python, SQL, d
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
 ![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=plotly&logoColor=white)
-![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=000)
+
 
 ### Development & Tools
 
@@ -54,7 +57,6 @@ Throughout my studies, I have been developing practical skills in Python, SQL, d
 
 ## 📊 GitHub Stats
 
-<!-- Replace ADD_YOUR_GITHUB_USERNAME in both links below with your GitHub username. -->
 <p align="left">
   <img height="170" src="https://github-readme-stats.vercel.app/api?username=RafaelOliveira-on&show_icons=true&theme=tokyonight&count_private=true" alt="Rafael's GitHub statistics" />
   <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=RafaelOliveira-on&layout=compact&theme=tokyonight" alt="Rafael's most-used languages" />
