@@ -61,12 +61,3 @@ Throughout my studies, I have been developing practical skills in Python, SQL, d
   <img height="170" src="https://github-readme-stats.vercel.app/api?username=RafaelOliveira-on&show_icons=true&theme=tokyonight&count_private=true" alt="Rafael's GitHub statistics" />
   <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=RafaelOliveira-on&layout=compact&theme=tokyonight" alt="Rafael's most-used languages" />
 </p>
-
----
-
-## 🚀 Philosophy
-
-> _"Every project is an opportunity to learn, solve a real problem, and build something better."_
-
-⭐ If you find my projects useful, consider starring a repository.  
-🤝 I am always open to learning, collaboration, and meaningful technology projects.
